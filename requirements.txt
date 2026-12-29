@@ -1,0 +1,11 @@
+streamlit>=1.50
+pandas>=2.2
+numpy
+altair>=5.4
+openpyxl>=3.1
+chromadb>=1.0
+rank-bm25>=0.2
+openai>=1.50
+python-dotenv
+pypdf>=4
+python-docx>=1.1
